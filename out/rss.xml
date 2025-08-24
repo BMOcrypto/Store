@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>AutoDrop Store</title>
+  <link>https://<your-username>.github.io/<your-repo></link>
+  <description>Automated affiliate/dropship storefront. Products sync from external feeds; checkout happens on vendor sites.</description>
+  
+  <item>
+    <title>Welcome to AutoDrop</title>
+    <link>https://<your-username>.github.io/<your-repo>/blog/launch.html</link>
+    <description><![CDATA[ How the store works. ]]></description>
+    <pubDate>Wed, 20 Aug 2025 00:00:00 +0000</pubDate>
+    <guid>https://<your-username>.github.io/<your-repo>/blog/launch.html</guid>
+  </item>
+  
+</channel>
+</rss>

@@ -1,0 +1,32 @@
+name: Fetch, Build & Deploy
+
+on:
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: '23 5 * * *'  # daily sync+deploy
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: pip install pyyaml
+      - name: Fetch feeds
+        working-directory: site
+        run: python scripts/fetch_feeds.py
+      - name: Build static site
+        working-directory: site
+        run: python scripts/build.py
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: site/out

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog — AutoDrop Store</title>
+  <meta name="description" content="News and updates">
+  <link rel="canonical" href="https://<your-username>.github.io/<your-repo>/blog/index.html">
+  <link rel="alternate" type="application/rss+xml" title="AutoDrop Store RSS" href="https://<your-username>.github.io/<your-repo>/rss.xml">
+  <style>
+    :root { --brand: #3B82F6; --ink: #0F172A; }
+    * { box-sizing: border-box; }
+    body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin:0; color:#0f172a; background:#fff; }
+    header { padding: 1rem 1.25rem; border-bottom: 1px solid #e5e7eb; display:flex; align-items:center; gap:.75rem; }
+    header a { text-decoration:none; color:inherit; }
+    .brand { font-weight: 800; letter-spacing:.2px; }
+    nav a { margin-right: 1rem; color:#334155; }
+    nav a:hover { color:#0f172a; }
+    .container { width: min(1100px, 92%); margin: 0 auto; }
+    .hero { padding: 2rem 0; display:grid; gap: .75rem; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap:1rem; }
+    .card { border:1px solid #e5e7eb; border-radius: 12px; padding: 1rem; background:#fff; transition: box-shadow .15s ease; }
+    .card:hover { box-shadow: 0 6px 20px rgba(2,6,23,.06); }
+    .muted { color:#64748b; }
+    .price { font-weight:700; }
+    .btn { display:inline-block; padding:.6rem .9rem; border-radius:8px; border:1px solid var(--brand); color:#fff; background:var(--brand); text-decoration:none; }
+    .btn.secondary { background:#fff; color: var(--brand); }
+    footer { margin-top: 4rem; border-top:1px solid #e5e7eb; padding:2rem 0; font-size:.95rem; color:#444; }
+    img { width:100%; height:auto; border-radius:10px; }
+    pre,code { background:#f8fafc; padding:.15rem .35rem; border-radius:6px; }
+    .tag { font-size:.85rem; opacity:.8; margin-right:.35rem; }
+    .newsletter { border:1px dashed #94a3b8; padding:1rem; border-radius:10px; background:#f8fafc; }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Store", "name": "AutoDrop Store", "url": "https://<your-username>.github.io/<your-repo>", "description": "Automated affiliate/dropship storefront. Products sync from external feeds; checkout happens on vendor sites."}</script>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between;">
+      <a class="brand" href="/">AutoDrop Store</a>
+      <nav>
+        <a href="/products/index.html">Products</a>
+        <a href="/blog/index.html">Blog</a>
+        <a href="/rss.xml">RSS</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Blog</h1>
+<div class="grid">
+  
+  <div class="card">
+    <h3><a href="/blog/launch.html">Welcome to AutoDrop</a></h3>
+    <p class="muted">How the store works.</p>
+    <a class="btn secondary" href="/blog/launch.html">Read</a>
+  </div>
+  
+</div>
+
+  </main>
+  <footer>
+    <div class="container">
+      <div><strong>AutoDrop Store</strong> — Curated deals from trusted vendors — fulfilled off-site</div>
+      <div class="muted">© 2025 You — <a href="mailto:you@example.com">you@example.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>

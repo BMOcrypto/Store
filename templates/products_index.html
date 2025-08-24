@@ -1,0 +1,13 @@
+<h1>All Products</h1>
+<p class="muted">We redirect you to partner sites for secure checkout.</p>
+<div class="grid">
+  {% for p in products %}
+  <div class="card">
+    <img src="{{ p.thumbnail_url }}" alt="{{ p.title }}">
+    <h3><a href="/products/{{ p.slug }}.html">{{ p.title }}</a></h3>
+    <div class="muted">{% for t in p.tags %}<span class="tag">#{{ t }}</span>{% endfor %}</div>
+    <div class="price">{{ site.currency_symbol }}{{ p.price }}</div>
+    <a class="btn" href="{{ p.product_url }}" target="_blank" rel="noopener">Buy</a>
+  </div>
+  {% endfor %}
+</div>

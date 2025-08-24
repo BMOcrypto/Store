@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+  <url>
+    <loc>https://<your-username>.github.io/<your-repo>/</loc>
+  </url>
+  
+  <url>
+    <loc>https://<your-username>.github.io/<your-repo>/products/index.html</loc>
+  </url>
+  
+  <url>
+    <loc>https://<your-username>.github.io/<your-repo>/blog/index.html</loc>
+  </url>
+  
+  <url>
+    <loc>https://<your-username>.github.io/<your-repo>/products/demo-001-wireless-anc-headphones.html</loc>
+  </url>
+  
+  <url>
+    <loc>https://<your-username>.github.io/<your-repo>/products/demo-002-4k-action-camera.html</loc>
+  </url>
+  
+  <url>
+    <loc>https://<your-username>.github.io/<your-repo>/products/demo-003-usb-c-gan-charger-65w.html</loc>
+  </url>
+  
+  <url>
+    <loc>https://<your-username>.github.io/<your-repo>/blog/launch.html</loc>
+  </url>
+  
+</urlset>

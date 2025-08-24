@@ -1,0 +1,38 @@
+<h1>{{ site.site_tagline }}</h1>
+<p class="muted">{{ site.description }}</p>
+
+<div class="newsletter">
+  <h3>Get new product drops by email</h3>
+  {% if site.newsletter_provider == "buttondown" %}
+  <form action="{{ site.newsletter_action }}" method="post" target="popupwindow">
+    <input type="email" name="email" placeholder="you@example.com" required>
+    <button class="btn" type="submit">Subscribe</button>
+  </form>
+  {% else %}
+  <p>Add your newsletter form in <code>data/store.yml</code>.</p>
+  {% endif %}
+</div>
+
+<h2>Featured Products</h2>
+<div class="grid">
+  {% for p in products %}
+    <div class="card">
+      <img src="{{ p.thumbnail_url }}" alt="{{ p.title }}">
+      <h3><a href="/products/{{ p.slug }}.html">{{ p.title }}</a></h3>
+      <div class="muted">{% for t in p.tags %}<span class="tag">#{{ t }}</span>{% endfor %}</div>
+      <div class="price">{{ site.currency_symbol }}{{ p.price }}</div>
+      <a class="btn" href="{{ p.product_url }}" target="_blank" rel="noopener">Buy</a>
+    </div>
+  {% endfor %}
+</div>
+
+<h2>Latest Posts</h2>
+<div class="grid">
+  {% for a in posts %}
+    <div class="card">
+      <h3><a href="/blog/{{ a.slug }}.html">{{ a.title }}</a></h3>
+      <p class="muted">{{ a.summary }}</p>
+      <a class="btn secondary" href="/blog/{{ a.slug }}.html">Read</a>
+    </div>
+  {% endfor %}
+</div>
